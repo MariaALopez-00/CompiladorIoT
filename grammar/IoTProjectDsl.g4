@@ -49,3 +49,4 @@ NUMERO    : [0-9]+;
 ID        : [a-zA-Z_][a-zA-Z_0-9]*;
 COMMENT   : '//' ~[\r\n]* -> skip;
 WS        : [ \t\r\n]+ -> skip;
+
