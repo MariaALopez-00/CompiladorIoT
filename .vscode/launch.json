@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Compilador IoT (Archivo Inválido)",
+            "request": "launch",
+            "mainClass": "org.gr.compiler.Main",
+            "preLaunchTask": null,
+            "vmArgs": "-cp 'tools/*;build/classes'",
+            "args": ["examples/${fileBasename}"]
+        },
+    ]
+}

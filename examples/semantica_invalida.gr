@@ -1,0 +1,6 @@
+sensor termistor;
+defObj ventilador;
+
+X = estado termistor;
+
+if T < 15 encender ventilador;  

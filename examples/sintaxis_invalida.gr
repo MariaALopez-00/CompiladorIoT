@@ -1,0 +1,3 @@
+sensor fotoresistor;
+
+L < estado fotoresistor;

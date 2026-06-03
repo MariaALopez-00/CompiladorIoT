@@ -1,0 +1,17 @@
+// Creación de sensores
+sensor termistor;
+sensor fotoresistor;
+
+// Creación de actuadores
+defObj ventilador;
+defObj calefactor;
+defObj lamparas;
+
+// Variable que lee el estado actual de los sensores
+T = estado termistor;
+L = estado fotoresistor;
+
+// Reglas condicionales manuales
+if T > 27 encender ventilador;
+if T < 15 encender calefactor;
+if L < 10 encender lamparas;
